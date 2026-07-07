@@ -1,2 +1,2 @@
 # Git-Demo
-learning Git and Github from basics
+learning Git and Github from basics.
